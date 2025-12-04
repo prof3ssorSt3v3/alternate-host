@@ -64,6 +64,7 @@ h3 {
 pre,
 code {
   font-family: var(--ff-mono);
+  background-color: var(--color-accent);
 }
 header {
   background-color: var(--color-primary);
